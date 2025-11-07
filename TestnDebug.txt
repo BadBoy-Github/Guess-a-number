@@ -1,0 +1,13 @@
+
+1. Added ASCII art for better visual
+2. Set Scanner Instance for different methods
+3. Converted if into switch
+4. Recursionning gameIntro method on invalid input = repeat the game if user gives an invalid input
+5. Closed the scanner on end of the method
+6. Separated the game, checkDiff, gameWin and gameOver into separate methods
+7. Copied the actual value of life in max_life variable for future use
+8. Closed the scanner on gameWin and gameOver
+9. Wrapped the gameOver method calling into an if block
+10. Separated the condition for higher value of guessnum and ran_num for custom returns
+11. Debug the error in checkDiff method; Changed the actual error logic with new corrected logic
+12. Added ASCII art for both endings.
